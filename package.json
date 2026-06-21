@@ -135,7 +135,7 @@
     "sass": "^1.71.1",
     "shx": "^0.3.4",
     "sinon": "^17.0.1",
-    "storybook": "^7.6.17",
+    "storybook": "^10.4.6",
     "storybook-addon-web-components-knobs": "^0.3.20",
     "storybook-version": "^0.1.1",
     "stylelint": "^15.11.0",
@@ -152,6 +152,6 @@
   "resolutions": {
     "ws": "8.17.1",
     "@microsoft/fast-foundation": "2.49.6",
-    "playwright": "1.49.1"
+    "playwright": "1.61.0"
   }
 }
